@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voiceover Acoustic Alignment"
+  short_description: "Synthesize voiceover and build phrase-level timelines"
+  default_prompt: "Use $voiceover-acoustic-alignment to synthesize one WAV and produce a phrase-level timeline."
